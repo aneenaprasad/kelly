@@ -1,0 +1,32 @@
+{
+  "search_metadata": {
+    "search_scope": "Entire Ernakulam district, Kerala, India",
+    "institute_type": "Private IT training institutes only",
+    "search_date": "2025-10-24",
+    "search_strategy": [
+      "Google search with IT training keywords + Ernakulam + contact info",
+      "Justdial.com directory search",
+      "Google Maps location-based search",
+      "Sulekha, Yellow Pages, and education directories",
+      "Cross-verification across multiple sources"
+    ],
+    "required_fields": [
+      "institute_name",
+      "full_address",
+      "locality_ward",
+      "postal_pin",
+      "district",
+      "website",
+      "phone_numbers",
+      "email_address",
+      "contact_person",
+      "courses_offered",
+      "year_established",
+      "source_urls",
+      "verification_status"
+    ]
+  },
+  "institutes": [],
+  "missing_data_institutes": [],
+  "search_log": []
+}
