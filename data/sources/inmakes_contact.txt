@@ -1,0 +1,8 @@
+Title: 404 Page Not Found
+
+URL Source: https://inmakesedu.com/contact
+
+Warning: Target URL returned error 404: Not Found
+
+Markdown Content:
+Controller or its method is not found: \App\Controllers\Contact::index

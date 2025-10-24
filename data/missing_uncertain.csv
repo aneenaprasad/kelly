@@ -1,0 +1,4 @@
+institute_name,missing_fields,uncertain_fields,notes,preferred_next_action
+Techmindz,primary_phone; primary_email,n/a,Phone/email not visible on contact text; confirm via call,call
+SMEClabs Kochi,postal_pin; primary_email,n/a,PIN not shown on page; get email/confirm phone,call
+Zoople,verification second source,n/a,Footer shows contact but page 404; confirm by phone or Google Maps,call
