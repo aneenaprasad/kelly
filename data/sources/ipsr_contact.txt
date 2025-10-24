@@ -1,0 +1,579 @@
+Title: ipsr solutions limited : Data Science,Artificial Intelligence,RHCE,RHCSA, Digital Marketing, AWS,Cloud Python: Training, Kochi, Calicut,Kottayam, Kerala, India
+
+URL Source: https://www.ipsr.org/contact/
+
+Warning: Target URL returned error 404: Not Found
+
+Markdown Content:
+ipsr solutions limited : Data Science,Artificial Intelligence,RHCE,RHCSA, Digital Marketing, AWS,Cloud Python: Training, Kochi, Calicut,Kottayam, Kerala, India | ipsr solutions, Kerala, India
+
+===============
+
+[![Image 5: logo](https://www.ipsr.org/static/images/logo-large.01f8c4a3d4f7.png)![Image 6: logo](https://www.ipsr.org/static/images/ipsr-white-logo.37635be99ff5.png)](https://www.ipsr.org/)
+
+*   [Home](https://www.ipsr.org/)
+*   [Courses](https://www.ipsr.org/contact/#)
+    *   [Red Hat Certification](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [About RHEL](https://www.ipsr.org/rhel-10)
+        *   [Market Research](https://www.ipsr.org/red-hat-certification-research)
+        *   [Examination Offers](https://www.ipsr.org/course/red-hat-examination-offers)
+        *   [Red Hat Exam Guide](https://www.ipsr.org/red-hat-exam-guide)
+        *   [Red Hat Global Certification](https://www.ipsr.org/red-hat-linux-training-kerala)
+        *   [Red Hat Learning Subscription](https://www.ipsr.org/course/red-hat-learning-subscription)
+        *   [Red Hat Skill Test](https://skills.ole.redhat.com/en?partner=ipsr_kerala)
+        *   [Red Hat Certified Architect (RHCA)](https://www.ipsr.org/course/red-hat-certified-architect)
+        *   [Red Hat Academy India Challenge](https://www.ipsr.org/red-hat-academy-india-challenge-2024)
+        *   [Government-aided Certifications](https://www.ipsr.org/rhcsa-rhce-certification-with-central-govt-incentives)
+        *   [Hatathon](https://www.ipsr.org/hatathon)
+
+###### Certifications
+
+* * *
+
+[RHCSA](https://www.ipsr.org/course/red-hat-certified-system-administrator-rhcsa-training-course-kerala)
+Red Hat Certified System Administrator (RH124 & RH134)
+
+[RHCE](https://www.ipsr.org/course/red-hat-certified-engineer-rhce-training-course-kerala)
+Red Hat Certified Engineer (RH294)
+
+[DO188](https://www.ipsr.org/course/red-hat-openshift-development-containers-with-podman-D0188-training-course)
+Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188)
+
+[DO280](https://www.ipsr.org/course/red-hat-openshift-administration-production-cluster-D0280-training-course)
+Red Hat OpenShift Administration II: Configuring a Production Cluster(DO280)
+
+[DO322](https://www.ipsr.org/course/red-hat-openshift-installation-lab-DO322)
+Red Hat OpenShift Installation Lab (DO322)
+
+[AI267](https://www.ipsr.org/course/developing-and-deploying-AI-ML-applications-on-red-hat-openshift-AI-AI267)
+Developing and Deploying AI/ML Applications on Red Hat OpenShift AI (AI267)
+
+[RHCA](https://www.ipsr.org/course/red-hat-certified-architect-rhca-training-course-kerala)
+Red Hat Certified Architect
+
+##### IPSR, the world's leading Red Hat training partner with 37 national and international awards.
+
+    *   [CCNA](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/ccna-market-research)
+
+###### Certifications
+
+* * *
+
+![Image 7](https://www.ipsr.org/static/images/logos/ccna.175addecef53.svg)
+
+[CCNA 200-301](https://www.ipsr.org/course/ccna-training-institute-kerala)
+CCNA 200-301
+
+    *   [Cloud & DevOps](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Cloud & DevOps Engineering](https://www.ipsr.org/cloud-computing-and-devops-training-course-kerala)
+        *   [Market Research](https://www.ipsr.org/market-research-cloud-and-devops)
+
+###### Certifications
+
+* * *
+
+![Image 8](https://www.ipsr.org/static/images/logos/networkadmin.9bf484e711a8.svg)
+
+[Network Administration (NA-200)](https://www.ipsr.org/course/network-administration-training-kerala)
+Network Administration
+
+![Image 9](https://www.ipsr.org/static/images/logos/linux.fafa1f29839e.svg)
+
+[Linux System Administration (RH199)](https://www.ipsr.org/course/linux-system-administration-training-kerala)
+Linux System Administration
+
+![Image 10](https://www.ipsr.org/static/images/logos/ansible.9d14d995ee7b.svg)
+
+[Linux Automation With Ansible (RH294)](https://www.ipsr.org/course/linux-automation-ansible-training-kerala)
+Linux Automation With Ansible
+
+![Image 11](https://www.ipsr.org/static/images/logos/aws.e626e0ffb032.svg)
+
+[AWS Solutions Architect (SAA-CO3)](https://www.ipsr.org/course/aws-solutions-architect-certificate-training-kerala)
+AWS Certified Solutions Architect
+
+![Image 12](https://www.ipsr.org/static/images/logos/azure.2d47407f1b10.svg)
+
+[Azure Cloud Professional (AZ104)](https://www.ipsr.org/course/microsoft-azure-administration-training-certification-course)
+Azure Cloud Professional
+
+###### Certifications
+
+* * *
+
+![Image 13](https://www.ipsr.org/static/images/logos/python.10fdafa2d781.svg)
+
+[Python Programming](https://www.ipsr.org/course/pythonprogramming)
+Python Programming
+
+![Image 14](https://www.ipsr.org/static/images/logos/devOps.cf344b99dbd3.svg)
+
+[DevOps Tools (CD-500-M1)](https://www.ipsr.org/course/devops-tools-certification-training-kerala)
+DevOps Tools
+
+![Image 15](https://www.ipsr.org/static/images/logos/kubernate.5e6d0305bbf3.svg)
+
+[Containers and Container Orchestration (CD-500-M2)](https://www.ipsr.org/course/containers-and-kubernates)
+Containers and Container Orchestration
+
+![Image 16](https://www.ipsr.org/static/images/logos/intern.af04c37008c8.svg)
+
+[Practical Internship With Projects (CD-550)](https://www.ipsr.org/course/practical-cloud-internship-with-projects)
+Practical Internship With Projects
+
+    *   [Azure DevOps](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Azure DevOps Specialist Program](https://www.ipsr.org/course/azure-devops-specialist-program)
+
+###### Certifications
+
+* * *
+
+![Image 17](https://www.ipsr.org/static/images/logos/azure.2d47407f1b10.svg)
+
+[Azure Cloud Professional (AZ104)](https://www.ipsr.org/course/microsoft-azure-administration-training-certification-course-az-104)
+Azure Cloud Professional
+
+![Image 18](https://www.ipsr.org/static/images/logos/azure.2d47407f1b10.svg)
+
+[Microsoft Azure DevOps Training (AZ400)](https://www.ipsr.org/course/microsoft-azure-devops-certification-training)
+Microsoft Azure DevOps Training
+
+    *   [Kubernetes Certification](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/contact/#)
+
+###### Certifications
+
+* * *
+
+![Image 19](https://www.ipsr.org/static/images/logos/kubernate.5e6d0305bbf3.svg)
+
+[CKA (CKA )](https://www.ipsr.org/course/certified-kubernetes-administrator-training-kerala)
+Certified Kubernetes Administrator
+
+    *   [Digital Marketing](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/digitalmarketing-research)
+
+###### Certification
+
+* * *
+
+![Image 20](https://www.ipsr.org/static/images/logos/dm.4f49004195f0.svg)
+
+[AEO, GEO & SEO Specialist Certificate Course with Internship](https://www.ipsr.org/course/aeo-geo-seo-certification-course)
+AEO, GEO & SEO Specialist Certificate Course with Internship
+
+![Image 21](https://www.ipsr.org/static/images/logos/smm.290838158299.svg)
+
+[Social Media Marketing Professional Course](https://www.ipsr.org/course/online-social-media-marketing-course-kerala)
+Social Media Marketing Professional Course
+
+![Image 22](https://www.ipsr.org/static/images/logos/smm_ad.e9390d07fbc7.svg)
+
+[Advanced Certification In Social Media Marketing](https://www.ipsr.org/course/advanced-online-social-media-marketing-course-kerala)
+Advanced Certification In Social Media Marketing
+
+![Image 23](https://www.ipsr.org/static/images/logos/socialmedia.8668d199b13f.svg)
+
+[Search Engine Optimisation(SEO) Advanced Certification Program](https://www.ipsr.org/course/online-search-engine-optimisation-seo-course-kerala)
+Search Engine Optimisation(SEO) Advanced Certification Program
+
+![Image 24](https://www.ipsr.org/static/images/logos/dm.4f49004195f0.svg)
+
+[Advanced Certification In Digital Marketing](https://www.ipsr.org/course/best-online-digital-marketing-course-kerala)
+Advanced Certification In Digital Marketing
+
+    *   [Programming Language](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/programming-language-research)
+
+###### Certifications
+
+* * *
+
+![Image 25](https://www.ipsr.org/static/images/logos/python.10fdafa2d781.svg)
+
+[Python Professional](https://www.ipsr.org/course/best-python-training-institute-in-kerala)
+Python Professional
+
+![Image 26](https://www.ipsr.org/static/images/logos/php.aff2e5677455.svg)
+
+[PHP Professional](https://www.ipsr.org/course/php-professional-training-kerala)
+PHP Professional
+
+![Image 27](https://www.ipsr.org/static/images/logos/dotnet.9686f8d9e51f.svg)
+
+[ASP.net Professional](https://www.ipsr.org/course/dotnet-professional-training-kerala)
+ASP.net Professional
+
+![Image 28](https://www.ipsr.org/static/images/logos/java.2ae4636a86ab.svg)
+
+[Java Professional](https://www.ipsr.org/course/java-professional-training-kerala)
+Java Professional
+
+    *   [Data Science & AI](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Data Science & AI](https://www.ipsr.org/best-data-science-and-ai-course-in-kerala)
+
+        *   [Market Research](https://www.ipsr.org/datascience-ai-research)
+
+###### Certifications
+
+* * *
+
+![Image 29](https://www.ipsr.org/static/images/logos/analytics.dded8b02dd85.svg)
+
+[Professional Data Analytics](https://www.ipsr.org/course/data-analytics-course-kerala)
+Certification Course On Professional Data Analytics
+
+![Image 30](https://www.ipsr.org/static/images/logos/datascience.227410ac6126.svg)
+
+[Data Science and AI](https://www.ipsr.org/course/data-science-and-ai-course-kerala)
+Certification in Data Science and AI
+
+![Image 31](https://www.ipsr.org/static/images/logos/business-analytics-icon.aff8aea83c78.svg)
+
+[Professional Business Analytics](https://www.ipsr.org/course/business-analytics-course-kerala)
+Professional Business Analytics
+
+![Image 32](https://www.ipsr.org/static/images/logos/power-bi-icon.5c0f128be4f8.svg)
+
+[Power BI](https://www.ipsr.org/course/power-bi-training-kerala)
+A Comprehensive Guide to Data Visualization and Analytics
+
+    *   [Research](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/datascience-ai-research)
+
+###### Certifications
+
+* * *
+
+![Image 33](https://www.ipsr.org/static/images/logos/ai.7d1f3d397530.svg)
+
+[Advanced Data Science and Artificial Intelligence](https://www.ipsr.org/course/advanced-data-science-and-ai-training-kerala)
+Advanced Certification in Data Science and Artificial Intelligence
+
+![Image 34](https://www.ipsr.org/static/images/logos/machine-learning.016dc2141208.svg)
+
+[Python for Interdisciplinary Research](https://www.ipsr.org/course/python-for-interdisciplinary-research)
+Python for Interdisciplinary Research
+
+    *   [Web Development](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/market-research-web-development)
+
+###### Certifications
+
+* * *
+
+![Image 35](https://www.ipsr.org/static/images/logos/dj.e6e3f5dc7c19.svg)
+
+[Python and Django Full Stack Web Development](https://www.ipsr.org/course/python-and-django-full-stack-developer-course-kerala)
+Python and Django Full Stack Web Development
+
+![Image 36](https://www.ipsr.org/static/images/element/coding.1e519ca7431f.svg)
+
+[Mastering Full Stack Development With React](https://www.ipsr.org/course/mern-full-stack-development-with-react-js-training-kerala)
+Mastering Full Stack Development With React
+
+![Image 37](https://www.ipsr.org/static/images/element/angular-icon.bd36449981b1.png)
+
+[Mastering Full-Stack Development:ANGULAR, NODE.JS, MYSQL](https://www.ipsr.org/course/best-angular-nodejs-mysql-full-stack-training-Kerala)
+Mastering Full-Stack Development:ANGULAR, NODE.JS, MYSQL
+
+    *   [Cyber Security](https://www.ipsr.org/contact/#)
+
+###### Get started
+
+* * *
+
+        *   [Market Research](https://www.ipsr.org/cybersecurity-research)
+
+###### Certifications
+
+* * *
+
+![Image 38](https://www.ipsr.org/static/images/logos/cybersecurity.f355b4c28eec.svg)
+
+[Certification In Cloud And Cyber Security](https://www.ipsr.org/course/best-cloud-and-cyber-security-certification-training-institute-kerala)
+Certification In Cloud And Cyber Security
+
+![Image 39](https://www.ipsr.org/static/images/logos/pent.503715a22c38.svg)
+
+[Cyber Security Professional Penetration Tester (PENT)](https://www.ipsr.org/course/cyber-security-peneteration-tester-course-kerala)
+Cyber Security Professional Penetration Tester (PENT)
+
+    *   [Course Schedule](https://www.ipsr.org/course/schedule)
+
+*   [Services](https://www.ipsr.org/contact/#)
+
+###### IT Finishing School
+
+* * *
+
+[](https://www.ipsr.org/services/it-finishing-school)
+Bridging the gap between academics and the IT industry through OBE-based, project-driven training with assured placement support.
+
+    *    In-depth technology training
+    *    Live projects
+    *    100% placement support
+    *    Experience certificate
+
+[View more](https://www.ipsr.org/contact/#)
+
+###### Red Hat Academy
+
+* * *
+
+[](https://www.ipsr.org/services/red-hat-academy)
+Empowering institutions with real-world skills and Red Hat’s global, industry-aligned certifications.
+
+    *    Free Industrial tie-up & MOU with Red Hat, the world’s leading open-source company 
+    *    Hands-on Linux curriculum for Academic Institutions 
+    *    Value-Added Courses, Internships & Global IT Certification programmes 
+    *    Connect with Red Hat instructors and students in the Red Hat Learning Community
+
+[View more](https://www.ipsr.org/contact/#)
+
+###### Campus to Career
+
+* * *
+
+[](https://www.ipsr.org/student-program)
+A holistic program to help students bridge the gap between academics and industry practice.
+
+    *    Academic Project Only
+    *    Academic Project + Placement Training
+    *    Academic Project + Internship
+    *    The Complete Launchpad
+
+[View more](https://www.ipsr.org/contact/#)
+
+###### Institutional MoU
+
+* * *
+
+![Image 40](https://www.ipsr.org/static/images/inst-mou/jct.4a5f99b9a90c.svg)
+
+[Coimbatore, Pichanur](https://www.jct.ac.in/)
+Coimbatore
+
+TamilNadu – 641105
+
+![Image 41](https://www.ipsr.org/static/images/inst-mou/st_marys.c53abd5759f9.png)
+
+[St. Mary’s College](https://smcp.ac.in/)
+Puthanangadi 
+
+Angadippuram Via Malappuram 
+
+Kerala – 679321
+
+![Image 42](https://www.ipsr.org/static/images/inst-mou/little_flower.3f17ecfcc132.png)
+
+[Little Flower Women's College (Autonomous)](https://littleflowercollege.edu.in/)
+Guruvayoor 
+
+Puthenpally P.O 
+
+Kerala – 680 103
+
+*   [Placements](https://www.ipsr.org/contact/#)###### Placement List
+
+* * *
+
+[Red Hat Certification](https://www.ipsr.org/placements/?course=Red%20Hat%20Certification)
+Placements  ![Image 43](https://www.ipsr.org/static/images/logos/devOps.cf344b99dbd3.svg)[Cloud & DevOps](https://www.ipsr.org/placements/?course=Cloud%20%26%20DevOps)
+Placements  ![Image 44](https://www.ipsr.org/static/images/logos/dm.4f49004195f0.svg)[Digital Marketing](https://www.ipsr.org/placements/?course=Digital%20Marketing)
+Placements  ![Image 45](https://www.ipsr.org/static/images/logos/dj.e6e3f5dc7c19.svg)[Web Development](https://www.ipsr.org/placements/?course=Web%20Development)
+Placements  [Explore All](https://www.ipsr.org/placements/)
+Placements   ###### A Job A Day
+
+* * *
+
+[](https://www.ipsr.org/placements/job-a-day)
+A non-stop recruitment marathon powered by ipsrjobs.com. In 2018, as part of the beginning of our 20th-anniversary celebrations, we have started this recruitment marathon – Jobathon ( A Job A Day ) to recruit professionals through IPSR. These non-stop recruitment days have started with the mass recruitment for Nissan Digital Hub Trivandrum - The world’s first Digital Hub of Nissan Motor Corporation, Japan
+
+[View more](https://www.ipsr.org/contact/#)  ###### Testimonials
+
+* * *
+
+[Red Hat Certification](https://www.ipsr.org/testimonials/?course=Red%20Hat%20Certification)
+Testimonials  ![Image 46](https://www.ipsr.org/static/images/logos/devOps.cf344b99dbd3.svg)[Cloud & DevOps](https://www.ipsr.org/testimonials/?course=Cloud%20%26%20DevOps)
+Testimonials  ![Image 47](https://www.ipsr.org/static/images/logos/dm.4f49004195f0.svg)[Digital Marketing](https://www.ipsr.org/testimonials/?course=Digital%20Marketing)
+Testimonials  ![Image 48](https://www.ipsr.org/static/images/logos/dj.e6e3f5dc7c19.svg)[Web Development](https://www.ipsr.org/testimonials/?course=Web%20Development)
+Testimonials  [Explore All](https://www.ipsr.org/testimonials/)
+Testimonials   ###### Success Stories
+
+* * *
+
+[](https://www.ipsr.org/placements/success-stories)
+Explore our collection of inspiring success stories where individuals share their journeys of overcoming challenges, achieving milestones. Join us in celebrating these remarkable successes and discover the motivation to pursue your own goals.
+
+[View more](https://www.ipsr.org/contact/#)    
+*   [Internships](https://www.ipsr.org/contact/#)![Image 49](https://www.ipsr.org/static/images/logos/ai.7d1f3d397530.svg)[Certificate Course on Data Science & Artificial Intelligence with Industry Internship](https://www.ipsr.org/certificate-course-data-science-artificial-intelligence-internship)
+A CSR-powered AI Certificate Programme  ![Image 50](https://www.ipsr.org/static/images/logos/ai.7d1f3d397530.svg)[Certificate Course on Cloud, Automation & Cybersecurity with Industry Internship](https://www.ipsr.org/ai-integrated-cloud-cybersecurity-automation-course)
+A CSR-powered AI Integrated Certificate Programme   ![Image 51](https://www.ipsr.org/static/images/logos/ai.7d1f3d397530.svg)[Certificate Course on AI-Integrated Digital Marketing with Industry Internship](https://www.ipsr.org/ai-integrated-digital-marketing-certificate-internship)
+A CSR-powered AI Integrated Certificate Programme  ![Image 52](https://www.ipsr.org/static/images/logos/ai.7d1f3d397530.svg)[AI Career Accelerator](https://www.ipsr.org/ai-career-internship-program-for-job-seekers)
+For Job Seekers   ![Image 53](https://www.ipsr.org/static/images/logos/intern.af04c37008c8.svg)[Yuva Aatma Nirbhar Project](https://www.ipsr.org/internships/yan)
+AI Integrated Internship in Digital Marketing for Students     
+*   [Offers](https://www.ipsr.org/offers)
+*   [Knowledge Hub](https://www.ipsr.org/contact/#)
+    *   [Workshops](https://www.ipsr.org/workshop)
+    *   [Events](https://www.ipsr.org/event)
+    *   [Blog](https://www.ipsr.org/blog)
+    *   [Course Schedule](https://www.ipsr.org/course/schedule)
+    *   [Case Study](https://www.ipsr.org/case-study)
+
+*   [Our Company](https://www.ipsr.org/contact/#)
+    *   [About IPSR](https://www.ipsr.org/about-ipsr)
+    *   [Silver Jubilee](https://www.ipsr.org/ipsr-silver-jubilee)
+    *   [Instructors](https://www.ipsr.org/instructor)
+    *   [Awards & Recognitions](https://www.ipsr.org/awards-and-recognitions)
+    *   [Products](https://ipsrsolutions.com/)
+    *   [Valin Technologies - UK](https://valintechnologies.co.uk/)
+    *   [Valin Solutions - Canada](https://valinsolutions.ca/)
+    *   [Valin Technologies - USA](https://valintechnologies.us/)
+
+*   [Contact Us](https://www.ipsr.org/contact-us)
+
+[×](javascript:void(0) "Clear search box")
+
+Custom Search
+
+Sort by:
+
+Relevance
+
+Relevance
+
+Date
+
+[![Image 54: ipsr solutions](https://www.ipsr.org/static/images/25-years-sub.839be5b1864a.svg)](https://www.ipsr.org/ipsr-silver-jubilee)
+
+### Celebrating 25 Years of IPSR
+
+[Join our journey](https://www.ipsr.org/ipsr-silver-jubilee)
+
+![Image 55](https://www.ipsr.org/static/images/element/error404-01.338fd422bdcf.svg)
+Oh No, Something Went Wrong!
+----------------------------
+
+Either something went wrong or this page doesn't exist anymore.
+
+[Take me to Homepage](https://www.ipsr.org/)
+
+[![Image 56](https://www.ipsr.org/static/images/common/action_box_5.200cbca23bbb.jpeg)](https://www.ipsr.org/rhcsa-rhce-certification-with-central-govt-incentives)
+
+[![Image 57: logo](https://www.ipsr.org/static/images/logo-large.01f8c4a3d4f7.png)![Image 58: logo](https://www.ipsr.org/static/images/ipsr-white-logo.37635be99ff5.png)](https://www.ipsr.org/)
+ipsr solutions limited. Merchants Association Building M.L. Road, Kottayam, Kerala - 686001
+
+**India:** Kottayam, Kochi, Calicut: City & UL Cyber Park, Bangalore
+
+**UK:** London **US:** Austin **Canada:** Ontario
+
+*   ![Image 59](https://www.ipsr.org/static/images/logos/RedHatAdvancedBusinessPartnerlogo.8bdbf30e1e36.png)
+
+##### Company
+
+*   [About us](https://www.ipsr.org/about-ipsr)
+*   [Contact us](https://www.ipsr.org/contact-us)
+*   [News and Blogs](https://www.ipsr.org/blog)
+*   [Refund Policy](https://www.ipsr.org/refund-and-cancellation-policy/)
+
+##### Services
+
+*   [IT Finishing School](https://www.ipsr.org/services/it-finishing-school)
+*   [Red Hat Academy](https://www.ipsr.org/services/red-hat-academy)
+*   [A Job A Day](https://www.ipsr.org/placements/job-a-day)
+
+##### Products
+
+*   [Questionpaper.ai](https://questionpaper.ai/)
+*   [QnSmart i](https://ipsrsolutions.com/qnsmarti)
+*   [deQ OBE](https://ipsrsolutions.com/deq-obe)
+*   [deQ Accreditation](https://ipsrsolutions.com/deq-accreditation)
+*   [deQ AMA](https://ipsrsolutions.com/deq-ama)
+*   [deQ Learning](https://ipsrsolutions.com/deq-learning)
+
+##### Contact
+
+\ [+91 9447294635](https://wa.me/9447294635) ,[+91 9447169776](https://wa.me/9447169776)(8:00 AM to 10:00 PM IST)
+
+[training@ipsrsolutions.com](mailto:training@ipsrsolutions.com)
+
+*   [](https://www.facebook.com/ipsrsolutions)
+*   [](https://www.instagram.com/ipsr_solutions_ltd/)
+*   [](https://www.threads.net/@ipsr_solutions_ltd)
+*   [](https://twitter.com/ipsr_solutions)
+*   [](https://www.linkedin.com/company/ipsr-solutions-ltd/)
+*   [](https://www.pinterest.com/ipsrsolutions/?invite_code=8e025e0657ce4806965d7410dd7cef9b)
+*   [](https://youtube.com/@ipsrsolutions)
+
+* * *
+
+2025 © ipsr solutions limited 
+
+*   
+[Language](https://www.ipsr.org/contact/#)
+    *   [![Image 60](https://www.ipsr.org/static/images/flags/uk.5e43de709e00.svg)English](https://www.ipsr.org/contact/#)
+
+*   [Terms of use](https://www.ipsr.org/terms-of-use)
+*   [Privacy policy](https://www.ipsr.org/privacy-policy)
+
+###### Write to us:
+
+[training@ipsrsolutions.com](mailto:training@ipsrsolutions.com)
+
+[+91 9447294635](https://wa.me/9447294635)
+
+[+91 9447169776](https://wa.me/9447169776)
+
+[Request a Callback](https://www.ipsr.org/chat-modal/)[training@ipsrsolutions.com](mailto:training@ipsrsolutions.com)[+91 9447294635](https://wa.me/9447294635)[+91 9447169776](https://wa.me/9447169776)
